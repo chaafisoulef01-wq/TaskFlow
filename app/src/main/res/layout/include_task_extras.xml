@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin" android:text="@string/attachments_title"
+        android:textAppearance="?attr/textAppearanceTitleSmall" />
+    <TextView
+        android:id="@+id/tvAttachHint" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="@string/attachments_hint_new"
+        android:textAppearance="?attr/textAppearanceBodySmall" />
+    <LinearLayout
+        android:id="@+id/llAttachments" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" />
+    <Button
+        android:id="@+id/btnAddAttachment" style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/add_attachment" />
+</LinearLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="@dimen/margin">
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin" android:layout_weight="1"
+            android:orientation="vertical">
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTitle" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="@string/task_title_hint">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textCapSentences" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small" android:hint="@string/description_hint">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDesc" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="top"
+                    android:inputType="textMultiLine|textCapSentences" android:minLines="3" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/priority" android:textAppearance="?attr/textAppearanceTitleSmall" />
+            <RadioGroup
+                android:id="@+id/rgPriority" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbLow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/priority_low" />
+                <RadioButton android:id="@+id/rbMedium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/priority_medium" />
+                <RadioButton android:id="@+id/rbHigh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/priority_high" />
+            </RadioGroup>
+            <CheckBox
+                android:id="@+id/cbDone" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/task_done" />
+            <include
+            android:id="@+id/extras" layout="@layout/include_task_extras"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <Button
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin"
+                android:text="@string/save" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

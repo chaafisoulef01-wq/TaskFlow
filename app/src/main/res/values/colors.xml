@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tf_primary">#2563EB</color>
+    <color name="tf_on_primary">#FFFFFF</color>
+    <color name="tf_low">#2E7D32</color>
+    <color name="tf_medium">#EF6C00</color>
+    <color name="tf_high">#C62828</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="logo_background">#FFFFFF</color>
+</resources>
